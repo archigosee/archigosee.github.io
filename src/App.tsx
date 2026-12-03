@@ -325,7 +325,7 @@ function ProjectCard({ project, index, onOpen }: { project: Project; index: numb
   )
 }
 
-const FILTERS: ('All' | Category)[] = ['All', 'Health', 'Fintech', 'Web', 'AI & Bots']
+const FILTERS: ('All' | Category)[] = ['All', 'Health', 'Fintech', 'Web', 'Mobile', 'AI & Bots']
 
 function Projects({ onOpen }: { onOpen: (p: Project, rect: DOMRect, state: CoverState) => void }) {
   const [filter, setFilter] = useState<(typeof FILTERS)[number]>('All')
@@ -456,7 +456,7 @@ function Contact() {
           <br />
           <span className="grad">Let's build it.</span>
         </h2>
-        <p className="muted">Web platforms, mobile apps, AI automations or a rebuild of something that already exists. I'm open to freelance and full-time roles.</p>
+        <p className="muted">Web platforms, mobile apps, AI automations or a rebuild of something that already exists. I'm open to remote, freelance and full-time roles.</p>
         <a className="contact-email" href={`mailto:${profile.email}`}>
           {profile.email}
         </a>
@@ -469,6 +469,9 @@ function Contact() {
           </button>
           <a className="btn ghost" href={profile.github} target="_blank" rel="noreferrer">
             GitHub ↗
+          </a>
+          <a className="btn ghost" href={profile.linkedin} target="_blank" rel="noreferrer">
+            LinkedIn ↗
           </a>
         </div>
       </div>

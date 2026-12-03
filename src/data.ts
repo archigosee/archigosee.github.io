@@ -1,4 +1,4 @@
-export type Category = 'Health' | 'Fintech' | 'Web' | 'AI & Bots'
+export type Category = 'Health' | 'Fintech' | 'Web' | 'Mobile' | 'AI & Bots'
 
 export type Project = {
   id: string
@@ -23,6 +23,7 @@ export const profile = {
   role2: 'AI Automation',
   location: 'Ethiopia',
   github: 'https://github.com/archigosee',
+  linkedin: 'https://www.linkedin.com/in/kaleab-mekonnen-4a6932277/',
   handle: 'archigosee',
   email: 'kaleabmekonnen45@gmail.com',
   quote: 'Programming is 10% coding and 90% figuring out why it is not working.',
@@ -36,13 +37,15 @@ export const projects: Project[] = [
     year: '2026',
     accent: '#22d3ee',
     platform: 'ai',
-    summary: 'An AI helper for the health sector, using Google Gemini to support patients and clinicians with fast, contextual answers.',
+    summary:
+      'An Amharic-first clinical co-pilot for Ethiopia’s Health Extension Workers: describe symptoms by text or voice, get guided follow-up questions and a clear referral flag when danger signs appear. Accepted into EAII startup incubation (2026).',
     highlights: [
-      'Gemini-powered assistant built and shipped through Google AI Studio',
-      'TypeScript front end with Python and notebook tooling for experiments',
-      'Deployed on Vercel for instant global access',
+      'Amharic / English toggle with voice input',
+      'Confidence-based follow-up questions and danger-sign referral banners',
+      'Offline queuing, with an offline fallback engine when the cloud AI is unreachable',
+      'Installable PWA, tested on Android, deployed on Vercel',
     ],
-    stack: ['TypeScript', 'React', 'Gemini API', 'Python', 'Vercel'],
+    stack: ['TypeScript', 'React', 'Express', 'Gemini API', 'PWA', 'Vercel'],
     live: 'https://healthextend-ai.vercel.app',
   },
   {
@@ -93,21 +96,7 @@ export const projects: Project[] = [
       'Admin portal to manage appointments and content',
     ],
     stack: ['SvelteKit', 'Supabase', 'PostgreSQL', 'Tailwind 4', 'PWA'],
-  },
-  {
-    id: 'clinic-ms',
-    title: 'Clinic Management System',
-    category: 'Health',
-    year: '2026',
-    accent: '#a78bfa',
-    platform: 'web',
-    summary: 'A lightweight workflow app for physiotherapy clinics: receptionist, doctor and admin roles share a real-time patient queue and reports.',
-    highlights: [
-      'Role-based access for reception, doctors and admins',
-      'Real-time queue and reporting on Firestore',
-      'Firebase Auth and Hosting',
-    ],
-    stack: ['React', 'Vite', 'Tailwind CSS', 'Firebase', 'Firestore'],
+    live: 'https://iyorhospital.com.et',
   },
   {
     id: 'faydapay',
@@ -126,6 +115,24 @@ export const projects: Project[] = [
     stack: ['Flutter', 'Dart', 'Go', 'PostgreSQL', 'Docker', 'OIDC'],
     live: 'https://faydapay-demo.vercel.app',
     apk: 'https://faydapay-demo.vercel.app/downloads/faydapay-demo.apk',
+  },
+  {
+    id: 'bete3d',
+    title: 'Bete 3D — Web AR for Shops',
+    category: 'Web',
+    year: '2026',
+    accent: '#f472b6',
+    platform: 'web',
+    summary:
+      'See furniture, appliances and decor in your own room at true size, straight from a Telegram link or a QR price tag. No app to install. Shops send photos and measurements; they get product pages, printable QR tags and a monthly views report.',
+    highlights: [
+      'Web AR with model-viewer: WebXR, Android Scene Viewer and iOS Quick Look',
+      'CLI that scales every 3D model to its real size and keeps it under 5 MB for mid-range phones',
+      '“Will it fit?” check, Amharic and English pages, privacy-first visit counter',
+      '64 automated tests; runs entirely on Cloudflare’s free tier (Pages + D1)',
+    ],
+    stack: ['JavaScript', 'Node.js', 'model-viewer', 'Cloudflare Pages', 'D1'],
+    live: 'https://bete-3d.pages.dev',
   },
   {
     id: 'car-rental',
@@ -191,6 +198,21 @@ export const projects: Project[] = [
     stack: ['Next.js', 'TypeScript', 'Node.js'],
     live: 'https://z-mart1.vercel.app',
     repo: 'https://github.com/archigosee/z-mart1',
+  },
+  {
+    id: 'focuslock',
+    title: 'FocusLock',
+    category: 'Mobile',
+    year: '2026',
+    accent: '#a3e635',
+    platform: 'mobile',
+    summary: 'A no-distraction Android app: start a focus session and distracting apps stay blocked until it ends, with a multi-step challenge to quit early.',
+    highlights: [
+      'App blocking with Accessibility Services and Device Admin',
+      'Sessions resume after a reboot; session history',
+      'Material 3 design',
+    ],
+    stack: ['Android', 'Java', 'Material 3'],
   },
   {
     id: 'amharic-assistant',
