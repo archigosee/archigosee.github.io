@@ -62,7 +62,6 @@ export const projects: Project[] = [
       'Accessibility and performance treated as first-class requirements',
     ],
     stack: ['Next.js', 'TypeScript', 'Tailwind CSS', 'React Hook Form', 'Zod'],
-    live: 'https://wada-clinic-pi.vercel.app',
   },
   {
     id: 'clinic-management',
