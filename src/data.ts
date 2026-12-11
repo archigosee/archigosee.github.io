@@ -80,6 +80,7 @@ export const projects: Project[] = [
     ],
     stack: ['React', 'Vite', 'TypeScript', 'Tailwind CSS', 'Firebase Auth', 'Firestore'],
     live: 'https://clinic-flow-demo-ecru.vercel.app',
+    repo: 'https://github.com/archigosee/physiotherapy',
   },
   {
     id: 'eyor',
@@ -113,6 +114,7 @@ export const projects: Project[] = [
     ],
     stack: ['Flutter', 'Dart', 'Go', 'PostgreSQL', 'Docker', 'OIDC'],
     live: 'https://faydapay-demo.vercel.app',
+    repo: 'https://github.com/archigosee/faydapay-backend',
     apk: 'https://faydapay-demo.vercel.app/downloads/faydapay-demo.apk',
   },
   {
@@ -132,6 +134,7 @@ export const projects: Project[] = [
     ],
     stack: ['JavaScript', 'Node.js', 'model-viewer', 'Cloudflare Pages', 'D1'],
     live: 'https://bete-3d.pages.dev',
+    repo: 'https://github.com/archigosee/ar-shop-kit',
   },
   {
     id: 'car-rental',
@@ -166,6 +169,7 @@ export const projects: Project[] = [
     ],
     stack: ['Next.js', 'TypeScript', 'Tailwind', 'Radix UI', 'Vercel'],
     live: 'https://coffee-origins-demo.vercel.app',
+    repo: 'https://github.com/archigosee/coffee-supply-chain-tracker',
   },
   {
     id: 'ethiotech',
@@ -184,6 +188,7 @@ export const projects: Project[] = [
     ],
     stack: ['Next.js', 'TypeScript', 'Supabase', 'PostgreSQL', 'Tailwind', 'Vercel'],
     live: 'https://ethiotech-demo.vercel.app',
+    repo: 'https://github.com/archigosee/EthiTech',
   },
   {
     id: 'zmart',
