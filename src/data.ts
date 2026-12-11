@@ -196,7 +196,6 @@ export const projects: Project[] = [
     highlights: ['Next.js storefront', 'Product catalogue and cart', 'Several iterations across JS and TS builds'],
     stack: ['Next.js', 'TypeScript', 'Node.js'],
     live: 'https://z-mart1.vercel.app',
-    repo: 'https://github.com/archigosee/z-mart1',
   },
   {
     id: 'focuslock',
