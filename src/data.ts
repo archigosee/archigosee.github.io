@@ -215,14 +215,14 @@ export const projects: Project[] = [
   },
   {
     id: 'amharic-assistant',
-    title: 'Amharic Voice Assistant',
+    title: 'Selam: Amharic Voice Assistant',
     category: 'AI & Bots',
-    year: '2023',
+    year: '2026',
     accent: '#e879f9',
     platform: 'ai',
-    summary: 'A digital assistant that understands voice commands in Amharic and carries out actions, bringing voice computing to a low-resource language.',
-    highlights: ['Speech recognition for Amharic', 'Command parsing mapped to device actions', 'Research roots in AI lab work'],
-    stack: ['Python', 'Speech Recognition', 'NLP'],
+    summary: 'Selam, a voice assistant for Android that you talk to in Amharic: say a reminder, timer or question and the app turns it into an action. Work in progress.',
+    highlights: ['Flutter app with recording, live waveform, chat UI and an offline demo mode', 'Fixed JSON contract with the AI (transcript, intent, slots, Amharic reply), so the app never parses free text', 'Gemini is called only from a small serverless proxy with signed install tokens and rate limits, so the API key never reaches the phone', 'Tests for the app and the proxy run in CI'],
+    stack: ['Flutter', 'Dart', 'Gemini API', 'Node.js', 'Vercel'],
     repo: 'https://github.com/archigosee/Digital-Assistant',
   },
   {
@@ -235,7 +235,6 @@ export const projects: Project[] = [
     summary: 'Telegram bots and Telegram Mini Apps that automate customer interactions and read Telegram user data right inside the chat.',
     highlights: ['Telegram Bot API automation in Python and JavaScript', 'Mini App front ends in React and Next.js', 'Deployed on Vercel'],
     stack: ['Telegram API', 'React', 'Next.js', 'Python'],
-    repo: 'https://github.com/archigosee/zobelbot',
   },
 ]
 
